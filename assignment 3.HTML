@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/form/"method="POST">
+    <div>
+        <label for="fullname">ชื่อ - นามสกุล</label>
+        <input type="text" id="fullname" name="username"requirde>
+    </div>
+    <div>
+        <label for="username">อีเมล</label>
+        <input type="email"id="useremail"requirde>
+    </div>
+    <div>
+        <label for="topic">หัวข้อติดต่อ</label>
+        <select name="user_topic" id="topic">
+            <option value="general">สอบถาม</option>
+            <option value="support">แจ้งปัญหา</option>
+        </select>
+    </div>
+    <div>
+        <label for="message">ข้อความ</label>
+        <textarea name="usre_message" id="message"></textarea>
+    </div>
+    <div>
+<input type="checkbox"id="subscribe" name="subscribe" value="yes">
+<label for="subscride">รับช่าวสารจากเรา</label>
+    </div>
+    <div>
+        <button type="submit">ส่งข้อความ</button>
+    </div>
+    </form>
+</body>
+</html>
